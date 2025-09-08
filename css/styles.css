@@ -1,4 +1,71 @@
+/* notes:
+1. learned about * (universal selector) that applies to all elements
+
+2. for borders use (box-sizing: border-box;) - to 
+have the right size content inside the border
+
+3. learned about first-child and last-child selectors
+4. also nth-child(n) selector
+5. also learnd formula:
+    nth-child(3n) - every 3rd element
+    nth-child(3n+1) - every 3rd element starting from the first
+    nth-child(3n+2) - every 3rd element starting from the second
+    nth-child(even) - every even element
+    nth-child(odd) - every odd element
+
+6. learned about flex,gap
+7. width calc
+
+
+
+
+
+
+*/
+
+/* ----------- In lesson --------------- */
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    width: 1300px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+
 /* ----------- Global styles --------------- */
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;    
+
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
 body{
     font-family: 'Roboto', sans-serif;
     color: #434455;
@@ -16,6 +83,25 @@ a {
 /* ----------- Header --------------- */
 
 
+
+.header-nav{
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+.page-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+
 .logo {
     font-family: "Raleway", sans-serif;
         font-weight: 700;
@@ -24,10 +110,12 @@ a {
         letter-spacing: 0.03em;
         text-transform: uppercase;
         color: #4d5ae5;
+        padding: 24px 0;
+        margin-right: 76px;
 }
 
 .header-logo .logo-part {
-    color: #2e2f42;
+    color: #2e2f42;;
 }
 
 .footer-logo .logo-part {
@@ -48,6 +136,13 @@ font-weight: 500;
 .contacts{
     font-style: normal;
 }
+.contacts-list {
+    display: flex;
+    gap: 40px;
+    
+    }
+
+
 
 .contacts-link {
     font-size: 16px;
@@ -70,6 +165,8 @@ font-weight: 500;
 
 .hero{
     background-color: #2e2f42;
+    margin-bottom: 120px;
+    height: 600px;
 }
 
 .hero-title {
@@ -79,7 +176,13 @@ font-weight: 500;
     letter-spacing: 0.02em;
     text-align: center;
     color: #fff;
+    padding-top: 188px;
+    padding-bottom: 48px;
+    max-width: 496px;
+    margin-left: auto;
+    margin-right: auto;
 }
+
 
 .order-button {
         background: #4d5ae5;
@@ -88,6 +191,13 @@ font-weight: 500;
             line-height: 1.5;
             letter-spacing: 0.04em;
             color: #fff;
+            border: none;
+            border-radius: 4px;
+            padding: 14px 28px;
+            margin-top: 40px;  
+            display: block;
+            margin-left: auto;
+            margin-right: auto; 
 }
 
 .order-button:hover,
@@ -115,6 +225,11 @@ font-weight: 500;
     color: #434455;
 }
 
+.features-list{
+    display: flex;
+    gap: 24px;
+    margin-bottom: 120px;
+}
 
 
 
@@ -124,12 +239,37 @@ font-weight: 500;
 .our-team{
     background-color: #f4f4fd;
     text-transform: capitalize;
+    padding-top: 120px;
+    padding-bottom: 120px;
 }
 
 .team-item{
         background: #fff;
-        
+        padding-bottom: 32px;
+        max-width: 264px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+
 }
+
+.team-item img{
+    margin-bottom: 32px;
+    margin-top: 0px;
+}
+
+
+
+.team-list{
+    display: flex;
+    gap: 24px;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+}
+
 .team-title{
     font-weight: 700;
         font-size: 36px;
@@ -137,6 +277,7 @@ font-weight: 500;
         letter-spacing: 0.02em;
         text-align: center;
         color: #2e2f42;
+        margin-bottom: 72px;
 }
 
 
@@ -162,6 +303,16 @@ font-weight: 500;
 
 .portfolio{
     text-transform: capitalize;
+    margin-top: 120px;
+}
+
+.portfolio-list{
+    display: flex;
+    gap: 24px;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 120px;
 }
 
 .portfolio-title{
@@ -171,6 +322,16 @@ font-weight: 500;
         letter-spacing: 0.02em;
         text-align: center;
         color: #2e2f42;
+        margin-bottom: 72px;
+}
+
+.portfolio-item{
+    border-bottom: 1px solid #e7e9fc;
+    border-left: 1px solid #e7e9fc;
+    border-right: 1px solid #e7e9fc;
+    padding: 32px 16px;
+
+
 }
 
 .portfolio-name{
@@ -192,7 +353,11 @@ font-weight: 500;
 /* ----------- Footer --------------- */
 .page-footer {
     background-color: #2e2f42;
+
+    padding-top: 100px;
+    padding-bottom: 100px;
 }
+
 
 .footer-text{
         font-weight: 400;
@@ -200,4 +365,8 @@ font-weight: 500;
         line-height: 1.5;
         letter-spacing: 0.02em;
         color: #f4f4fd;
+        margin-top: 16px;
+        max-width: 262px;
+        margin-right: auto;
+        
 }
