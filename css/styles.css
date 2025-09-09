@@ -81,7 +81,6 @@ a {
 .header-nav{
     display: flex;
     align-items: center;
-    gap: 32px;
 }
 .page-header .container {
     display: flex;
@@ -161,7 +160,6 @@ font-weight: 500;
 .hero{
 background-color: #2e2f42;
     padding: 188px 0;
-    margin-bottom: 120px;
 }
 
 .hero-title {
@@ -244,7 +242,6 @@ background-color: #2e2f42;
 .features-list{
     display: flex;
     gap: 24px;
-    margin-bottom: 120px;
 }
 
 .features-item{
@@ -282,7 +279,6 @@ background-color: #2e2f42;
         0 1px 1px rgba(46, 47, 66, 0.16),
         0 1px 6px rgba(46, 47, 66, 0.08);
     width: calc((100% - 72px) / 4);
-    overflow: hidden;
 }
 
 .card-info {
@@ -312,7 +308,6 @@ background-color: #2e2f42;
 
 .portfolio{
     text-transform: capitalize;
-    margin-top: 120px;
     padding: 120px 0;
 }
 
@@ -371,6 +366,13 @@ background-color: #2e2f42;
 }
 
 .footer-logo {
+    font-family: "Raleway", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.17;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: #4d5ae5;
     display: inline-block;
     margin-bottom: 16px;
 }
@@ -381,8 +383,6 @@ background-color: #2e2f42;
         line-height: 1.5;
         letter-spacing: 0.02em;
         color: #f4f4fd;
-        margin-top: 16px;
-        max-width: 262px;
-        margin-right: auto;
+        max-width: 264px;
         
 }
